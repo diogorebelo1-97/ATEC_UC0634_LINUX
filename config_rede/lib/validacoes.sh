@@ -42,3 +42,19 @@ mascara_valida() {
 	[[ $1 =~ ^[0-9]{1,2}$ ]] && [ "$1" -ge 1 ] && [ "$1" -le 32 ]
 }
 
+# Pede um valor e verifica com as funçoes de verificação se esse valor esta correto
+# Se não estiver emite uma mensagem de erro e repete a pergunta
+# Uso: pedir_valor "Pergunta" função_de_validacao
+# A resposta válida fica guardada na variável "$resposta"
+pedir_valor() {
+	local pergunta="$1"
+	local validacao="$2"
+	while true;do
+		read -r -p "$pergunta: " resposta || return 1
+		if "$validacao" "$resposta"; then
+			escrever_log "INFO" "$pergunta: $resposta"
+			return 0
+		fi
+		log_erro "Valor inválido: '$resposta'. Tente novamente!"
+	done
+}
