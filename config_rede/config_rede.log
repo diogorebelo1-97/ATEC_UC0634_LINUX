@@ -1,0 +1,150 @@
+Mon Dec 21 01:03:24 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 01:03:24 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 01:03:24 PM WET 2026 [ERRO] Tens de executar o script em modo root: sudo ./config_rede.sh
+Mon Dec 21 01:03:40 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 01:03:40 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 01:03:40 PM WET 2026 [OK] A executar o script em modo root
+Mon Dec 21 01:03:40 PM WET 2026 [OK] O serviço nmcli está ativo
+Mon Dec 21 01:23:14 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 01:23:14 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 01:23:14 PM WET 2026 [OK] A executar o script em modo root
+Mon Dec 21 01:23:14 PM WET 2026 [OK] O serviço nmcli está ativo
+Mon Dec 21 01:23:20 PM WET 2026 [ERRO] Valor inválido: 'ens 33'. Tente novamente!
+Mon Dec 21 01:23:20 PM WET 2026 [ERRO] Valor inválido: ''. Tente novamente!
+Mon Dec 21 01:23:22 PM WET 2026 [INFO] Interface a configurar: ens33
+Mon Dec 21 01:23:41 PM WET 2026 [ERRO] Valor inválido: '192.168.171.300'. Tente novamente!
+Mon Dec 21 01:23:50 PM WET 2026 [INFO] Endereço IP (ex: 192.168.10.50): 192.168.171.50
+Mon Dec 21 01:23:53 PM WET 2026 [ERRO] Valor inválido: '40'. Tente novamente!
+Mon Dec 21 01:23:55 PM WET 2026 [INFO] Máscara (ex: 24): 24
+Mon Dec 21 01:24:06 PM WET 2026 [INFO] Gateway (ex: 192.168.10.1): 192.168.171.1
+Mon Dec 21 01:24:11 PM WET 2026 [ERRO] Valor inválido: '1.1.1'. Tente novamente!
+Mon Dec 21 01:24:14 PM WET 2026 [INFO] DNS primário (ex: 1.1.1.1): 1.1.1.1
+Mon Dec 21 01:24:19 PM WET 2026 [INFO] DNS secundário (ex: 8.8.8.8): 8.8.8.8
+Mon Dec 21 01:24:27 PM WET 2026 [AVISO] Configração cancelada pelo user. Não houve qualquer alteração!
+Mon Dec 21 01:24:37 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 01:24:37 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 01:24:37 PM WET 2026 [OK] A executar o script em modo root
+Mon Dec 21 01:24:37 PM WET 2026 [OK] O serviço nmcli está ativo
+Mon Dec 21 01:24:50 PM WET 2026 [ERRO] Valor inválido: 'eth9'. Tente novamente!
+Mon Dec 21 01:24:53 PM WET 2026 [INFO] Interface a configurar: ens33
+Mon Dec 21 01:25:01 PM WET 2026 [ERRO] Valor inválido: '192.168.171.300'. Tente novamente!
+Mon Dec 21 01:25:08 PM WET 2026 [INFO] Endereço IP (ex: 192.168.10.50): 182.168.171.50
+Mon Dec 21 01:25:12 PM WET 2026 [ERRO] Valor inválido: '40'. Tente novamente!
+Mon Dec 21 01:25:13 PM WET 2026 [INFO] Máscara (ex: 24): 24
+Mon Dec 21 01:25:20 PM WET 2026 [INFO] Gateway (ex: 192.168.10.1): 182.168.171.2
+Mon Dec 21 01:25:24 PM WET 2026 [ERRO] Valor inválido: '1.1.1'. Tente novamente!
+Mon Dec 21 01:25:28 PM WET 2026 [INFO] DNS primário (ex: 1.1.1.1): 1.1.1.1
+Mon Dec 21 01:25:31 PM WET 2026 [INFO] DNS secundário (ex: 8.8.8.8): 8.8.8.8
+Mon Dec 21 01:25:32 PM WET 2026 [AVISO] Configração cancelada pelo user. Não houve qualquer alteração!
+Mon Dec 21 01:45:59 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 01:45:59 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 01:45:59 PM WET 2026 [OK] A executar o script em modo root
+Mon Dec 21 01:45:59 PM WET 2026 [OK] O serviço nmcli está ativo
+Mon Dec 21 01:46:07 PM WET 2026 [INFO] Interface a configurar: ens33
+Mon Dec 21 01:46:18 PM WET 2026 [INFO] Endereço IP (ex: 192.168.10.50): 192.168.171.50
+Mon Dec 21 01:46:27 PM WET 2026 [INFO] Máscara (ex: 24): 24
+Mon Dec 21 01:46:38 PM WET 2026 [INFO] Gateway (ex: 192.168.10.1): 192.168.171.2
+Mon Dec 21 01:46:42 PM WET 2026 [INFO] DNS primário (ex: 1.1.1.1): 1.1.1.1
+Mon Dec 21 01:46:47 PM WET 2026 [INFO] DNS secundário (ex: 8.8.8.8): 8.8.8.8
+Mon Dec 21 01:46:50 PM WET 2026 [INFO] Configuração pedida: Interface: ens33 | IP/MASK: 192.168.171.50/24 | Gateway: 192.168.171.2 | DNS: 1.1.1.1 e 8.8.8.8
+Mon Dec 21 01:46:50 PM WET 2026 [INFO] A aplicar a configuração...
+Mon Dec 21 01:46:50 PM WET 2026 [INFO] A interface ens33 usa a ligação 'netplan-ens33'
+Mon Dec 21 01:46:50 PM WET 2026 [CMD] ip link set ens33 up
+Mon Dec 21 01:46:51 PM WET 2026 [OK] Ativar a interface ens33
+Mon Dec 21 01:46:51 PM WET 2026 [CMD] nmcli connection modify netplan-ens33 ipv4.method manual ipv4.addresses 192.168.171.50/24
+Mon Dec 21 01:46:51 PM WET 2026 [OK] Atribuir o endereço 192.168.171.50/24
+Mon Dec 21 01:46:51 PM WET 2026 [CMD] nmcli connection modify netplan-ens33 ipv4.gateway 192.168.171.2
+Mon Dec 21 01:46:51 PM WET 2026 [OK] Configurar o gateway 192.168.171.2
+Mon Dec 21 01:46:51 PM WET 2026 [CMD] nmcli connection modify netplan-ens33 ipv4.dns 1.1.1.1 8.8.8.8
+Mon Dec 21 01:46:51 PM WET 2026 [OK] Configurar os DNS's 1.1.1.1 e 8.8.8.8
+Mon Dec 21 01:46:51 PM WET 2026 [CMD] nmcli connection up netplan-ens33
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/3)
+Mon Dec 21 01:46:53 PM WET 2026 [OK] Aplicar a configuração a interface
+Mon Dec 21 01:46:56 PM WET 2026 [INFO] A testar a conectividade...
+Mon Dec 21 01:46:56 PM WET 2026 [OK] A interface ens33 está ativa
+Mon Dec 21 01:46:56 PM WET 2026 [OK] A interface ens33 tem o endereço 192.168.171.50/24
+PING 192.168.171.2 (192.168.171.2) 56(84) bytes of data.
+64 bytes from 192.168.171.2: icmp_seq=1 ttl=128 time=0.170 ms
+64 bytes from 192.168.171.2: icmp_seq=2 ttl=128 time=0.156 ms
+64 bytes from 192.168.171.2: icmp_seq=3 ttl=128 time=0.152 ms
+
+--- 192.168.171.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2082ms
+rtt min/avg/max/mdev = 0.152/0.159/0.170/0.007 ms
+Mon Dec 21 01:46:58 PM WET 2026 [OK] Ping ao Gateway com o ip 192.168.171.2 respondeu!
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=128 time=15.2 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=128 time=15.1 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=128 time=15.0 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2004ms
+rtt min/avg/max/mdev = 14.970/15.108/15.243/0.111 ms
+Mon Dec 21 01:47:00 PM WET 2026 [OK] Ping ao IP externo com o ip 8.8.8.8 respondeu!
+Mon Dec 21 01:47:00 PM WET 2026 [OK] O DNS resolveu o nome www.google.com para o ip 142.251.156.119
+Mon Dec 21 01:47:00 PM WET 2026 [OK] Configuração aplicada com sucesso!
+Mon Dec 21 01:50:56 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 01:50:56 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 01:50:56 PM WET 2026 [OK] A executar o script em modo root
+Mon Dec 21 01:50:56 PM WET 2026 [OK] O serviço nmcli está ativo
+Mon Dec 21 01:51:09 PM WET 2026 [INFO] Interface a configurar: ens33
+Mon Dec 21 01:51:23 PM WET 2026 [INFO] Endereço IP (ex: 192.168.10.50): 192.168.171.50
+Mon Dec 21 01:51:24 PM WET 2026 [INFO] Máscara (ex: 24): 24
+Mon Dec 21 01:51:33 PM WET 2026 [INFO] Gateway (ex: 192.168.10.1): 192.168.171.2
+Mon Dec 21 01:51:38 PM WET 2026 [INFO] DNS primário (ex: 1.1.1.1): 1.1.1.1
+Mon Dec 21 01:51:41 PM WET 2026 [INFO] DNS secundário (ex: 8.8.8.8): 8.8.8.8
+Mon Dec 21 01:51:43 PM WET 2026 [INFO] Configuração pedida: Interface: ens33 | IP/MASK: 192.168.171.50/24 | Gateway: 192.168.171.2 | DNS: 1.1.1.1 e 8.8.8.8
+Mon Dec 21 01:51:43 PM WET 2026 [INFO] A aplicar a configuração...
+Mon Dec 21 01:51:43 PM WET 2026 [INFO] A interface ens33 usa a ligação 'netplan-ens33'
+Mon Dec 21 01:51:43 PM WET 2026 [CMD] ip link set ens33 up
+Mon Dec 21 01:51:44 PM WET 2026 [OK] Ativar a interface ens33
+Mon Dec 21 01:51:44 PM WET 2026 [CMD] nmcli connection modify netplan-ens33 ipv4.method manual ipv4.addresses 192.168.171.50/24
+Mon Dec 21 01:51:44 PM WET 2026 [OK] Atribuir o endereço 192.168.171.50/24
+Mon Dec 21 01:51:44 PM WET 2026 [CMD] nmcli connection modify netplan-ens33 ipv4.gateway 192.168.171.2
+Mon Dec 21 01:51:44 PM WET 2026 [OK] Configurar o gateway 192.168.171.2
+Mon Dec 21 01:51:44 PM WET 2026 [CMD] nmcli connection modify netplan-ens33 ipv4.dns 1.1.1.1 8.8.8.8
+Mon Dec 21 01:51:44 PM WET 2026 [OK] Configurar os DNS's 1.1.1.1 e 8.8.8.8
+Mon Dec 21 01:51:44 PM WET 2026 [CMD] nmcli connection up netplan-ens33
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/3)
+Mon Dec 21 01:51:46 PM WET 2026 [OK] Aplicar a configuração a interface
+Mon Dec 21 01:51:49 PM WET 2026 [INFO] A testar a conectividade...
+Mon Dec 21 01:51:49 PM WET 2026 [OK] A interface ens33 está ativa
+Mon Dec 21 01:51:49 PM WET 2026 [OK] A interface ens33 tem o endereço 192.168.171.50/24
+PING 192.168.171.2 (192.168.171.2) 56(84) bytes of data.
+64 bytes from 192.168.171.2: icmp_seq=1 ttl=128 time=0.216 ms
+64 bytes from 192.168.171.2: icmp_seq=2 ttl=128 time=0.146 ms
+64 bytes from 192.168.171.2: icmp_seq=3 ttl=128 time=0.135 ms
+
+--- 192.168.171.2 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2032ms
+rtt min/avg/max/mdev = 0.135/0.165/0.216/0.035 ms
+Mon Dec 21 01:51:51 PM WET 2026 [OK] Ping ao Gateway com o ip 192.168.171.2 respondeu!
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=128 time=15.2 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=128 time=15.2 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=128 time=14.9 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 14.913/15.124/15.238/0.149 ms
+Mon Dec 21 01:51:53 PM WET 2026 [OK] Ping ao IP externo com o ip 8.8.8.8 respondeu!
+Mon Dec 21 01:51:53 PM WET 2026 [OK] O DNS resolveu o nome www.google.com para o ip 142.251.151.119
+Mon Dec 21 01:51:53 PM WET 2026 [OK] Configuração aplicada com sucesso!
+Mon Dec 21 02:01:30 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 02:01:30 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 02:01:30 PM WET 2026 [ERRO] Tens de executar o script em modo root: sudo ./config_rede.sh
+Mon Dec 21 02:02:39 PM WET 2026 [INFO] ======= Configuração de rede =======
+Mon Dec 21 02:02:39 PM WET 2026 [INFO] Executado por diogo na máquina diogo-VMware-Virtual-Platform
+Mon Dec 21 02:02:39 PM WET 2026 [OK] A executar o script em modo root
+Mon Dec 21 02:02:39 PM WET 2026 [OK] O serviço nmcli está ativo
+Mon Dec 21 02:02:49 PM WET 2026 [ERRO] Valor inválido: 'eth9'. Tente novamente!
+Mon Dec 21 02:02:51 PM WET 2026 [INFO] Interface a configurar: ens33
+Mon Dec 21 02:03:03 PM WET 2026 [ERRO] Valor inválido: '192.168.171.300'. Tente novamente!
+Mon Dec 21 02:03:08 PM WET 2026 [INFO] Endereço IP (ex: 192.168.10.50): 192.168.171.50
+Mon Dec 21 02:03:14 PM WET 2026 [ERRO] Valor inválido: '40'. Tente novamente!
+Mon Dec 21 02:03:15 PM WET 2026 [INFO] Máscara (ex: 24): 24
+Mon Dec 21 02:03:23 PM WET 2026 [INFO] Gateway (ex: 192.168.10.1): 192.168.171.2
+Mon Dec 21 02:03:27 PM WET 2026 [ERRO] Valor inválido: '1.1.1'. Tente novamente!
+Mon Dec 21 02:03:30 PM WET 2026 [INFO] DNS primário (ex: 1.1.1.1): 1.1.1.1
+Mon Dec 21 02:03:32 PM WET 2026 [INFO] DNS secundário (ex: 8.8.8.8): 8.8.8.8
+Mon Dec 21 02:03:34 PM WET 2026 [AVISO] Configração cancelada pelo user. Não houve qualquer alteração!

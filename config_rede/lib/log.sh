@@ -4,6 +4,8 @@
 # Registo de mensagens do ecrã em ficheiro
 #
 # LOG_FICHEIRO="nome_do_ficheiro_de_logs.log"
+#
+# Para usar função:
 # source lib/log.sh
 # ================================================
 
